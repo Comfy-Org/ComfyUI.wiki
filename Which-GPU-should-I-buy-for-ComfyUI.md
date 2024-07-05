@@ -1,16 +1,16 @@
 # Which GPU should I buy?
 
-This is a tier list of which consumer GPUs I would recommend for using with ComfyUI.
+This is a tier list of which consumer GPUs we would recommend for using with ComfyUI.
 
-In AI the most important thing is the software stack which is why this is ranked this way.
+In AI the most important thing is the software stack, which is why this is ranked this way.
 
 # S Tier
 
 ## Nvidia
 
-All Nvidia GPUs from the last 10 years (since Maxwell) are supported in pytorch and they work very well. 
+All Nvidia GPUs from the last 10 years (since Maxwell/GTX 900) are supported in pytorch and they work very well. 
 
-3000 series and above are recommended for best performance. More vram is always preferable.
+3000 series and above are recommended for best performance. More VRAM is always preferable.
 
 # B Tier
 
@@ -38,12 +38,11 @@ I expect things to improve over time especially once it is officially supported 
 
 ## AMD (Windows)
 
-It requires a pytorch extension (pytorch directml) or a custom zluda pytorch build.
+It requires a pytorch extension (pytorch DirectML) or a custom zluda pytorch build.
 
 You will have a painful experience.
 
 Things might improve in the future once they have pytorch ROCm working on windows.
-
 
 # F Tier
 
