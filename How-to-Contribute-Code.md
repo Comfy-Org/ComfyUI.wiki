@@ -2,6 +2,9 @@
 
 For general improvements/bug fixes just make a pull request. Try to make a single pull request for each change to make reviewing easier.
 
+## Broad Tips
+
+- avoid adding "sensitive" code, eg `eval(...)`, unless absolutely unavoidable
 
 ## Special Cases
 
