@@ -1,9 +1,8 @@
 ## General
 
-For general improvements/bug fixes just make a pull request. Try to make a single pull request for each change to make reviewing easier.
+For general improvements/bug fixes just make a pull request.
 
-## Broad Tips
-
+- Try to make a single pull request for each change to make reviewing easier, as opposed to large/bulky PRs.
 - avoid adding "sensitive" code, eg `eval(...)`, unless absolutely unavoidable
 
 ## Special Cases
