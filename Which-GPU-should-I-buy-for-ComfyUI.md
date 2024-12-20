@@ -50,6 +50,8 @@ Unsupported cards might be a real pain to get running.
 
 Officially supported in pytorch. It works but they love randomly breaking things with OS updates.
 
+Very slow. A lot of ops are not properly supported.
+
 ## Intel (Linux + Windows)
 
 It works but it requires a custom pytorch extension and there are sometimes some weird issues.
@@ -72,4 +74,4 @@ Things might improve in the future once they have pytorch ROCm working on window
 
 Pytorch doesn't work at all.
 
-Some quotes from someone with knowledge of the hardware and software stack: "Avoid", "Nothing works", "Worthless for any AI use"
+They are: "working on it", until they do actually get it working I recommend avoiding them completely because it might take them so long to make it work that the current hardware will be completely obsolete.
