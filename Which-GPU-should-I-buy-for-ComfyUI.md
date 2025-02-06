@@ -21,6 +21,7 @@ Older generations of cards will work however performance might be worse than exp
 
 Here is a quick summary of what is supported on each generation:
 
+* 50 series (blackwell): fp16, bf16, fp8, fp4
 * 40 series (ada): fp16, bf16, fp8
 * 30 series (ampere): fp16, bf16
 * 20 series (turing): fp16
