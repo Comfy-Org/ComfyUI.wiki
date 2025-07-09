@@ -33,6 +33,8 @@ Note that this table doesn't mean that it's completely unsupported to use fp16 o
 
 Don't be tempted by the cheap pascal workstation cards with lots of vram, your performance will be bad.
 
+Anything older than 2000 series like Volta or Pascal should be avoided because they are about to be deprecated in cuda 13.
+
 </details>
 
 # B Tier
